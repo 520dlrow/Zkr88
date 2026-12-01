@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="zikr_primary">#102f27</color>
+    <color name="zikr_background">#f5f2ea</color>
+    <color name="zikr_accent">#b18a4b</color>
+</resources>
