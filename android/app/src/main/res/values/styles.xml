@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.Zikr" parent="Theme.AppCompat.DayNight.NoActionBar">
+        <item name="android:statusBarColor">@color/zikr_primary</item>
+        <item name="android:navigationBarColor">@color/zikr_primary</item>
+        <item name="android:windowBackground">@color/zikr_background</item>
+    </style>
+</resources>
